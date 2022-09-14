@@ -1,4 +1,4 @@
-Percolation App
+# Percolation App
 
 ![Percolate App](https://github.com/jekeymer/Percolate/blob/main/percolate.png)
 
